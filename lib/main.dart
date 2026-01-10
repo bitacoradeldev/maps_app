@@ -17,7 +17,9 @@ class MainApp extends StatelessWidget {
       splitScreenMode: true,
       builder: (context, child) {
         return MaterialApp(
+          debugShowCheckedModeBanner: false,
           home: MapScreen(),
+          
         );
       },
     );
